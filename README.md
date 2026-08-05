@@ -22,7 +22,7 @@ holds the full write-up (spoilers) for its room.
 
 | Room | Focus | Difficulty | Write-up |
 | ---- | ----- | ---------- | -------- |
-| [Invoice 1487](https://tryhackme.com/room/invoice1487) | DFIR · offline artifact analysis · Sigma | Medium | [→ read](invoice-1487/) |
+| [Invoice 1487](https://tryhackme.com/room/invoice1487) | DFIR · offline artifact analysis · Sigma | Easy | [→ read](invoice-1487/) |
 | [Look Behind You](https://tryhackme.com/room/lookbehindyou) | Web enum → log forensics · Sigma | Easy | [→ read](look-behind-you/) |
 
 ---
@@ -48,7 +48,7 @@ rooms/
 │   └── assets/           room banner
 └── look-behind-you/
     ├── README.md         write-up
-    └── assets/
+    └── assets/           room banner
 ```
 
 ---
