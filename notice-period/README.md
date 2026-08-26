@@ -213,4 +213,12 @@ grep -A1 base64 case_seal.txt | tail -1 | base64 -d
 
 ---
 
-<p align="center"><a href="https://tryhackme.com/p/YOURPROFILE"><img src="assets/button_profile.svg" width="440"></a></p>
+<p align="center">
+  <a href="https://github.com/AnimSparrow">
+    <img src="assets/more_writeups.svg" width="360" alt="More write-ups">
+  </a>
+</p>
+
+<p align="center">
+  <sub>All data in this room is synthetic. Company, personnel, identifiers and addresses are invented.</sub>
+</p>
